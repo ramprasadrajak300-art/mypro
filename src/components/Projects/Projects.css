@@ -1,0 +1,169 @@
+/* ==========================
+   PROJECTS SECTION
+========================== */
+
+.projects{
+    padding:100px 10%;
+    background:#f8fafc;
+}
+
+.projects .section-title{
+    text-align:center;
+    font-size:48px;
+    font-weight:800;
+    margin-bottom:60px;
+}
+
+.projects .section-title span{
+    color:#2563eb;
+}
+
+/* ==========================
+   PROJECT GRID
+========================== */
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+    gap:35px;
+}
+
+/* ==========================
+   PROJECT CARD
+========================== */
+
+.project-card{
+    background:white;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 20px 45px rgba(37,99,235,.25);
+}
+
+/* ==========================
+   PROJECT IMAGE
+========================== */
+
+.project-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.project-card:hover img{
+    transform:scale(1.08);
+}
+
+/* ==========================
+   PROJECT CONTENT
+========================== */
+
+.project-content{
+    padding:25px;
+}
+
+.project-content h3{
+    font-size:28px;
+    color:#1e293b;
+    margin-bottom:15px;
+}
+
+.project-content p{
+    color:#64748b;
+    line-height:1.7;
+    font-size:17px;
+    margin-bottom:20px;
+}
+
+/* ==========================
+   TECHNOLOGY TAGS
+========================== */
+
+.tech{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.tech span{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    color:white;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.tech span:hover{
+    background:linear-gradient(135deg,#8b5cf6,#ec4899);
+    transform:scale(1.08);
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.project-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.project-buttons a{
+    flex:1;
+    text-align:center;
+    text-decoration:none;
+    padding:12px;
+    border-radius:12px;
+    color:white;
+    font-weight:700;
+    transition:.3s;
+}
+
+/* Live Demo */
+
+.project-buttons a:first-child{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+}
+
+/* GitHub */
+
+.project-buttons a:last-child{
+    background:linear-gradient(135deg,#8b5cf6,#ec4899);
+}
+
+.project-buttons a:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,.2);
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .projects{
+        padding:70px 6%;
+    }
+
+    .projects .section-title{
+        font-size:38px;
+    }
+
+    .project-content h3{
+        font-size:24px;
+    }
+
+    .project-buttons{
+        flex-direction:column;
+    }
+
+}

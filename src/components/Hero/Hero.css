@@ -1,0 +1,203 @@
+/* ===========================
+HERO
+=========================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 8%;
+    gap:60px;
+    background:#f8fafc;
+}
+
+/* LEFT */
+
+.hero-left{
+    flex:1;
+}
+
+.hero-left h4{
+    font-size:24px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.hero-left h1{
+    font-size:65px;
+    font-weight:800;
+    margin-bottom:15px;
+    line-height:1.2;
+}
+
+.hero-left h1 span{
+    color:#8b5cf6;
+}
+
+.hero-left h2{
+    font-size:30px;
+    color:#475569;
+    margin-bottom:20px;
+}
+
+.hero-left p{
+    font-size:18px;
+    line-height:1.8;
+    color:#64748b;
+    max-width:650px;
+}
+
+/* BUTTONS */
+
+.hero-buttons{
+    display:flex;
+    flex-direction:row;
+    gap:15px;
+    margin-top:35px;
+}
+
+.hero-btn{
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:10px;
+
+    width:180px;
+    height:55px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.hero-btn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.view-btn{
+
+    background:#2563eb;
+
+}
+
+.download-btn{
+
+    background:#16a34a;
+
+}
+
+.contact-btn{
+
+    background:#9333ea;
+
+}
+
+
+/* RIGHT */
+
+.hero-right{
+
+    flex:1;
+
+    display:flex;
+    justify-content:flex-end;
+
+}
+
+.image-box{
+
+    width:430px;
+    height:530px;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+
+}
+
+.image-box img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.image-box img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.hero{
+
+    flex-direction:column-reverse;
+    text-align:center;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+    flex-wrap:wrap;
+
+}
+
+
+.hero-left h1{
+
+    font-size:48px;
+
+}
+
+.hero-left h2{
+
+    font-size:24px;
+
+}
+
+.image-box{
+
+    width:320px;
+    height:400px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero-buttons{
+
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.hero-btn{
+
+    width:240px;
+
+}
+
+}
